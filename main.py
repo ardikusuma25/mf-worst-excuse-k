@@ -3,7 +3,7 @@
 import os
 
 OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-LINE = "My cat walked across my keyboard, read all three paragraphs, and 'k' was her professional opinion."
+LINE = "I dropped my phone in the sink, fished it out with one wet thumb, and 'k' was the only survivor of your three paragraphs."
 
 
 def write_entry():

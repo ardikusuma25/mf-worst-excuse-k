@@ -12,3 +12,6 @@ My cat walked across my keyboard, read all three paragraphs, and 'k' was her pro
   - `main.py`
   - `README.md`
   - `DONE.md`
+
+## Revisi 5 Des 2026
+Baris diganti: alasan lama berkucing di keyboard -> adegan HP jatuh ke wastafel, "k" satu-satunya yang selamat. Alasan: juri menilai detail konkret dan adegan yang jelas dengan putaran di pukulan terakhir; alat kucing-di-keyboard sudah basi.
